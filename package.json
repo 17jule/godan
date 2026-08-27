@@ -1,0 +1,24 @@
+{
+  "name": "java-var-gen",
+  "version": "1.0.0",
+  "description": "本地化 Java 变量名生成器 - 中文输入，输出符合 Java 规范的变量名",
+  "bin": {
+    "godan": "./dist/cli.js",
+    "gd": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["java", "variable", "naming", "chinese", "cli"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0"
+  }
+}
